@@ -1,0 +1,3 @@
+db.url=jdbc:mysql://localhost:3306/biblioteca_comunitaria?useSSL=false&serverTimezone=UTC
+db.user=root
+db.password=ALTERE_A_SENHA
